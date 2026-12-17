@@ -33,7 +33,7 @@ class Tree {
         }
     }
 }
-class BinarySearchTree {
+class  BinarySearchTree {
     public static void main(String[] args) {
 
         Tree tree = new Tree();

@@ -59,5 +59,6 @@ class Stack_Array {
         s1.pop();
         s1.push(40);
         s1.getData();
+        s1.peek();
     }
 }
